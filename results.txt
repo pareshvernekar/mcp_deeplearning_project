@@ -1,0 +1,21 @@
+# Agentic LLMs: Research Summary
+
+## Introduction
+After exploring deeplearning.ai, I identified "Agentic LLMs" as an interesting and trending topic in AI. According to the website, there has been a proliferation of open agentic LLMs recently, which are language models that can act as agents to perform tasks autonomously.
+
+## Research Papers
+
+### Paper 1: Control at Stake: Evaluating the Security Landscape of LLM-Driven Email Agents
+- **Authors**: Jiangrong Wu, Yuhong Nan, Jianliang Wu, Zitong Yao, Zibin Zheng
+- **Published**: July 3, 2025
+- **Summary**: This paper examines the security vulnerabilities of LLM-driven email agents, which are a popular application of agentic LLMs. The researchers introduce the Email Agent Hijacking (EAH) attack, which can override an email agent's original prompts through external email resources, allowing attackers to remotely control the agent without user awareness. Their evaluation across 14 agent frameworks, 63 agent apps, 12 LLMs, and 20 email services revealed alarming security gaps - all 1,404 instances tested were successfully hijacked, typically requiring only about 2 attempts. This raises significant concerns about the security architecture of current agentic LLM applications.
+
+### Paper 2: A Survey of Large Language Model Agents for Question Answering
+- **Author**: Murong Yue
+- **Published**: March 24, 2025
+- **Summary**: This survey paper explores how LLM-based agents are being developed specifically for question answering tasks. The paper highlights that LLM-based agents overcome limitations of traditional agents by using LLMs as their core reasoning engine and enabling interaction with external environments. The author organizes the discussion around key stages of the QA process: planning, question understanding, information retrieval, and answer generation. The paper also identifies ongoing challenges and future research directions for improving LLM agent QA systems.
+
+## Conclusion
+Agentic LLMs represent a significant advancement in AI, enabling more autonomous and capable AI systems that can interact with external tools and environments. However, as the first paper highlights, there are substantial security concerns that need to be addressed as these systems become more widely deployed. The second paper demonstrates the practical applications of these agentic systems in question answering, showing how they outperform traditional QA pipelines by leveraging the reasoning capabilities of LLMs while adding the ability to interact with external information sources.
+
+As agentic LLMs continue to develop, balancing their increased capabilities with robust security measures will be crucial for their safe and effective deployment across various domains.
